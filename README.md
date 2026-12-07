@@ -1,11 +1,14 @@
 ![Maria Gambino — full-stack developer. React, Next.js, Node.js, C#/.NET. I fix web apps that are already broken, and build LLM features that cite their sources.](banner.png)
 
-Full-stack developer — **React, Next.js, Node.js, C#/.NET**. Based in Italy (CET),
+Full-stack developer — **React, Angular, Next.js, Node.js, C#/.NET**. Based in Italy (CET),
 working in English and Italian.
 
 I build web applications and fix the ones that are already broken. I also build LLM
 features — retrieval, structured output, streaming — the parts that decide whether an
 AI feature is something a business can actually use, or just a demo.
+
+**Day to day:** TypeScript and JavaScript · React, Next.js, Angular · Node.js · C# and .NET ·
+HTML and CSS, Tailwind and Bootstrap · REST APIs · Claude and OpenAI APIs.
 
 ### The two repositories here
 
