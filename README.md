@@ -1,4 +1,4 @@
-## Maria Gambino
+![Maria Gambino — full-stack developer. React, Next.js, Node.js, C#/.NET. I fix web apps that are already broken, and build LLM features that cite their sources.](banner.png)
 
 Full-stack developer — **React, Next.js, Node.js, C#/.NET**. Based in Italy (CET),
 working in English and Italian.
