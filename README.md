@@ -18,6 +18,7 @@ portfolio anyone actually opens.
 **[nextjs-debug-casestudy](https://github.com/MariaGambino0/nextjs-debug-casestudy)** —
 six realistic Next.js bugs, each with the commit that plants it and the commit that
 fixes it, so you can reproduce the broken state yourself and read the diff of the fix.
+The fixed state is [deployed](https://nextjs-debug-casestudy.vercel.app), so you can click through the app first.
 Four of the six produce no error at all in development: they surface as *"sometimes"*,
 *"only in production"*, *"only for one client"*. The written case study covers symptom,
 reproduction, root cause, fix, and what stops it coming back.
